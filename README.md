@@ -3,11 +3,9 @@
 <div align="center">
   <h3>🍓About ME🍓</h3>
     
-    Hello, I'm freelance developer & student at Yonsei University. 
-    I develop web using React(Next.js), MySQL(MariaDB) DBMS.
-    I also build servers in a Linux environment, Synology Env.
-    Media production using Adobe products is also possible.
-    Recently, I'm interested in developing games using Unity.
+Hi, I'm a freelance developer and Yonsei University graduate.
+I develop web applications with Next.js and MySQL (MariaDB), and run virtualized server infrastructure on Proxmox VE (PVE), Linux, and Synology.
+Lately, I've been exploring Antigravity (AGY) plugin development and FPGA firmware optimization.
     
   
   <h3>🌐Languages🌐</h3>
