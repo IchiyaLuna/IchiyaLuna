@@ -1,4 +1,4 @@
-![waving](https://capsule-render.vercel.app/api?type=waving&height=200&text=Ichiya%20Luna&fontAlign=50&fontAlignY=40&color=gradient)
+![waving](https://capsule-render.vercel.app/api?type=waving&height=200&text=Ichigo%20Ame&fontAlign=50&fontAlignY=40&color=gradient)
 
 <div align="center">
   <h3>🍓About ME🍓</h3>
